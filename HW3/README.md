@@ -31,12 +31,10 @@ python eval.py     # evaluate average return
 python plot.py     # plot the learning curve
 ```
 Requires Python 3.6+, NumPy 1.20+ (not 2.0+), OpenCV, PyTorch, Matplotlib,
-Cloudpickle (per `HW3.pdf`).
+Cloudpickle (per the course brief).
 
-## About `HW3.pdf`
+## Notes
 
-This is the course-provided assignment brief/slide deck (Min-Chun Hu, NTHU)
-explaining the PPO algorithm, the four TODO items, and the grading rubric —
-it is **not** a self-authored report. Training checkpoints
-(`save/*.pt`, 101 files) were excluded from this repo to keep it lean (see
-root README).
+The course-provided assignment brief/slide deck (instructor material) is
+not included in this repo. Training checkpoints (`save/*.pt`, 101 files)
+were also excluded to keep the repo lean (see root README).
