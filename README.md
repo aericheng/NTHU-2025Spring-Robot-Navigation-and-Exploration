@@ -26,9 +26,9 @@ YOLOv8 物件偵測與語意分割感知模組。
 
 | Folder | Topic | Summary |
 |--------|-------|---------|
-| [HW1](HW1/) | Path Planning（路徑規劃） | Path planning implementation over grid maps. |
+| [HW1](HW1/) | Path Planning（路徑規劃） | Entry-point/demo script for grid-map path planning (A*/RRT/RRT*, selectable via CLI); the planner implementations themselves are part of the course-provided framework and are not included in this repo. |
 | [HW2](HW2/) | Navigation（導航） | Navigation algorithm built on the course's kinematic/path-planning simulation framework; includes the written report. |
-| [HW3](HW3/) | RL Navigation Agent & Vehicle Simulation（強化學習導航代理人與載具模擬） | A trained RL navigation agent (`agent.py`, `train.py`, `model.py`) evaluated across custom kinematic models and simulators for basic, bicycle, and differential-drive vehicles, with cubic-spline path generation and a PID/pure-pursuit-style path-tracking controller; includes the written report. |
+| [HW3](HW3/) | RL Navigation Agent & Vehicle Simulation（強化學習導航代理人與載具模擬） | A trained PPO agent (`agent.py`, `model.py`, `env_runner.py`) that outputs path-tracking actions directly (no classical PID/pursuit controller) for randomly generated cubic-spline paths, evaluated across custom kinematic models and simulators for basic, bicycle, and differential-drive vehicles; `HW3.pdf` is the course-provided assignment brief (PPO spec and grading rubric), not a self-authored report. |
 | [HW4](HW4/) | YOLOv8 Object Detection & Semantic Segmentation（物件偵測與語意分割） | Training scripts, a trained object-detection checkpoint, and result videos for YOLOv8-based object detection and semantic segmentation; includes the written report (docx + pdf). |
 | [Final-Project](Final-Project/) | Autonomous Car — Perception Datasets（自駕車專題感知資料集） | Roboflow-annotated object-detection (`find_pika/`) and segmentation (`segmentation/`) datasets used to train the final project's perception pipeline, plus a demo recording of the system in action. |
 | [Paper-Presentation](Paper-Presentation/) | Paper Presentation Script（論文報告講稿） | Presentation script for the assigned paper presentation. |
