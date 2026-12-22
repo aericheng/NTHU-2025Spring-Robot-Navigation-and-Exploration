@@ -6,8 +6,8 @@ nc: 2
 names: ['floor', 'wall']
 
 roboflow:
-  workspace: taica-3r4k4
+  workspace: "<roboflow-workspace>"
   project: final_project_segmentation
   version: 1
   license: CC BY 4.0
-  url: https://universe.roboflow.com/taica-3r4k4/final_project_segmentation/dataset/1
+  url: https://universe.roboflow.com/<roboflow-workspace>/final_project_segmentation/dataset/1

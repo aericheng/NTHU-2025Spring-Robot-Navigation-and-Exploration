@@ -1,6 +1,6 @@
 import os
 
-labels_dir = r"C:\Users\airae\Downloads\Final_Project_find_pika.v1i.yolov8 (1)\test\labels"  # 根據你的資料夾路徑調整
+labels_dir = os.path.join(os.path.dirname(os.path.abspath(__file__)), "test", "labels")  # 根據你的資料夾路徑調整
 classes = [0]  # 你的 class id 列表，例如只有 pika 就是 [0]
 
 for filename in os.listdir(labels_dir):
