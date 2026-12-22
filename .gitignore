@@ -1,0 +1,2 @@
+# YOLO label caches are regenerated on each training run
+*.cache
